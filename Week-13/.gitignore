@@ -1,25 +1,26 @@
 
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
 # Virtual environment
 .venv/
 venv/
 
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Test cache
-.pytest_cache/
-
-# Environment variables
+# Environment variables and API keys
 .env
+.env.*
 
-# Logs
-*.log
+# Runtime data and logs
+data/*.json
 
 # IDE
 .idea/
 .vscode/
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
+
+temp_tests/
